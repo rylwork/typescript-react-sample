@@ -1,7 +1,7 @@
 import React from 'react';
 import './App.css';
 import NewPost from './NewPost';
-import Post from './types';
+import Post, {PostKind} from './types';
 
 const App: React.FC = () => {
   const [posts, setPosts] = React.useState<readonly Post[]>([]);
@@ -15,9 +15,9 @@ const App: React.FC = () => {
         {posts.map(
           (post): React.ReactNode => {
             switch (post.kind) {
-              case 'text':
+              case PostKind.text:
                 return <p key={post.id}>{post.body}</p>;
-              case 'image':
+              case PostKind.image:
                 return <img key={post.id} src={post.src} />;
             }
           },
