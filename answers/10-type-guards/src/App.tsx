@@ -21,7 +21,7 @@ const App: React.FC = () => {
             if (isImagePost(post)) {
               return <img key={post.id} src={post.src} />;
             }
-            assertNever(post);
+            return assertNever(post);
           },
         )}
       </header>
