@@ -1,0 +1,10 @@
+{
+  "extends": "@threads/tsconfig",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "src",
+    "outDir": "lib",
+    "tsBuildInfoFile": "lib/tsconfig.tsbuildinfo",
+  },
+  "include": ["src"]
+}
