@@ -1,5 +1,5 @@
 {
-  "name": "@workshop/sync-external-store-valid",
+  "name": "@workshop/sync-external-store",
   "private": true,
   "sideEffects": false,
   "type": "module",
